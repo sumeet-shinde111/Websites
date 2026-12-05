@@ -12,7 +12,7 @@ const Hero = ()=>{
           </h1>
           <div className="subTagLine">We build bold brands, memorable campaigns and ideas that move people. From strategy to design, we help your business stand out.</div>
         
-          <button type="button" className="exploreWork">Explore Our Work</button>
+          <a href="#work" type="button" className="exploreWork">Explore Our Work</a>
         </div>
         
        

@@ -47,6 +47,8 @@
 }
 
 .exploreWork{
+    position: relative;
+    top: 7%;
     padding: 20px 30px;
     font-size: 18px;
     font-weight: 700;
@@ -56,6 +58,7 @@
     border: 1px solid #ff510a;
     border-radius: 50px;
     background: #ff510a;
+    color:#000;
 }
 .exploreWork:hover{
     background: #ff762f;

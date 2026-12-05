@@ -7,11 +7,17 @@
     padding: 18px;
 }
 
+.card:last-child{
+    border-bottom: 1px solid grey;
+    transition: border .7s, transform .7s, background .7s;
+}
+
 .card:hover{
     transform: translateY(-7px);
     border: 1px solid #ff510a;
     background: #000;
 }
+
 
 
 .serviceImage{
