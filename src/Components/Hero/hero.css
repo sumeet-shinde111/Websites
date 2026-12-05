@@ -16,8 +16,7 @@
 
 .leftSection{
     position: relative;
-    top: 150px;
-    left: 78px;
+    transform: translate(5%, 18%);
 }
 
 .tagline{
