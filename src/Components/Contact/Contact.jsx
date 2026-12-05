@@ -53,15 +53,15 @@ const socialMedia = [
         icon:behanceIcon,
     },
 ]
+
 const Contact = ()=>{
     return(
         <>
             <div className="container" id="contact">
-
                 <div className="innerContainer contactContainer">
                     <div className="contact-innerContainer">
                          <h2 className="contactTitle"> 
-                            Get in Touch
+                            Get in Touch<span className="dot">.</span>
                         </h2>
                         <div className="contactTagline tagLine">
                         Let's create something great

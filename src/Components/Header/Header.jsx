@@ -10,7 +10,7 @@ const links = [
   },
   {
     name:"Work",
-    href:"Work",
+    href:"work",
     className:"workLink"
   },
   {

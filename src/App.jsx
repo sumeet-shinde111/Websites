@@ -8,6 +8,7 @@ import About from './Components/About/About';
 import Statistics from './Components/Statistics/Statistics';
 import Contact from './Components/Contact/Contact';
 import Founder from './Components/Founder/Founder';
+import Work from './Components/Work/Work';
 
 function App() {
 
@@ -18,6 +19,7 @@ function App() {
     <About/>
     <Statistics/>
     <Services/>
+    <Work/>
     <Founder/>
     <Contact/>
     </>

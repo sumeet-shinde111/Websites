@@ -3,10 +3,11 @@
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
+    padding: 0 26px;
 }
 
 #founder{
-    height: 100vh;
+    /* height: 100vh; */
 }
 
 .founderTagLine{

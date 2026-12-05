@@ -1,0 +1,69 @@
+.workContainer{
+        /* display: flex; */
+    gap: 20px;
+
+}
+
+.workCardContainer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin: 50px 12px;
+    flex-wrap: wrap;
+}
+
+.workCard{
+    width: 31%;
+        margin: 40px 0;
+}
+
+.workTitle{
+    font-size: 46px;
+    margin: 20px 20px;
+    text-align: center;
+    color: #fff;
+    font-weight: 700;
+}
+
+.workCard img{
+     transition: all .3s ease;
+}
+
+.client{
+    width: 100%;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.client img:hover{
+    transform: scale(1.3);
+    /* transform: scale(1.5) */
+    /* transform: translateY(-5px) scale(1.02); */
+     /* transition: transform 0.3s ease-out, box-shadow 0.3s ease-out, border-color 0.2s ease; */
+}
+
+.clientName{
+      margin: 20px 5px 6px 5px;
+    font-size: 28px;
+    text-transform: capitalize;
+}
+
+.subText{
+    letter-spacing: 2px;
+}
+
+.zoom-img {
+  overflow: hidden;
+}
+
+.zoom-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: all .3s ease;
+}
+
+.zoom-img img:hover {
+  transform: scale(1.2);
+}
