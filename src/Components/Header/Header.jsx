@@ -1,4 +1,5 @@
-// import logo from '../../../public/images/logo/White-logo.svg';
+import {Link} from 'react-router-dom';
+import { HashLink } from 'react-router-hash-link';
 import logo from '../../../public/images/logo/White-logo.webp';
 import "./Header.css";
 
@@ -35,16 +36,17 @@ export const Header = ()=>{
        
             <div className="headerContainer">
                 <div className = "logoContainer">
-                    <a href={""} className="logo">
+                    <Link to={"/"} className="logo">
                         <img src={logo} alt='Logo' className='logoImage'></img>
-                    </a>
+                    </Link>
                 </div>
                 
                 <nav className='linkContainer'>
                   {
                     links.map((value,index)=>{
                       return(
-                        <a href ={`#${value.href}`} className={`link ${value.className}`} key = {index}>{value.name} </a>
+                        //used to scroll without using useEffect or useLocation hook just like javascript
+                        <HashLink smooth to ={`/#${value.href}`} className={`link ${value.className}`} key = {index}>{value.name} </HashLink>
                       )
                     })
                   }
