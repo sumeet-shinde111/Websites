@@ -10,7 +10,7 @@ const ContactOptions = ({src:Icon,label,value})=>{
                 <div className="optionContainer">
                     <div className="label">{label}</div>
                     {
-                        label == "Email" ? <a href="mailto:a@a.com">{value}</a> : <div className="optionValue">{value}</div>
+                        label == "Email" ? <a href="mailto:a@a.com">{value}</a> : <a href={`tel:${value}`} className="optionValue">{value}</a>
                     }
                 </div>
                 

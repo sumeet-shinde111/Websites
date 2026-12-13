@@ -11,12 +11,12 @@ import ContactOptions from "./ContactOptions";
 const contactOptions = [
     {
         label:"Email",
-        value:"a@a.com",
+        value:"team.garudaadvt@gmail.com",
         src:Mail,
     },
     {
         label:"Phone",
-        value:"1234567890",
+        value:"+917397979730",
         src:Phone,
     },
     {
