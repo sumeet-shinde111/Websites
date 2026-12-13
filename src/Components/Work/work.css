@@ -114,7 +114,7 @@
     z-index: 0;
 }
 
-/* Keeps your text crisp and on top of the blur */
+/* Keeps text crisp and on top of the blur */
 .brandCover>* {
     position: relative;
     z-index: 1;
@@ -156,9 +156,10 @@
     margin-right: 10px;
 }
 
-.overviewContainer{
-        margin: 60px 20px 20px 20px;
+.overviewContainer {
+    margin: 60px 20px 20px 20px;
 }
+
 .overview {
     font-size: 18px;
     text-transform: uppercase;
@@ -172,15 +173,17 @@
     font-size: 16px;
     letter-spacing: 2px;
     line-height: 23px;
-    color: #c2c2c2;
+    color: #c6c1bc;
 }
 
 .brief {
     width: 65%;
 }
 
-.brandImage{
+.brandImage {
     width: 100%;
     height: 100vh;
     background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
